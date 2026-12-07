@@ -1,4 +1,4 @@
-## Platzi - Angular 
+## Angular 
 #### Componentes y Servicios
 
 Proyecto creado en colaboración con **Platzi** como contribuidor a su comunidad.
